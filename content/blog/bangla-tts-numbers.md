@@ -1,5 +1,5 @@
 ---
-title: "\"1.2\" should be \"এক দশমিক দুই\": fixing numbers in Bangla text-to-speech"
+title: '"1.2" should be "এক দশমিক দুই": fixing numbers in Bangla text-to-speech'
 date: "2026-12-01"
 video: "cFVHtKEgEpc"
 summary: "My Bangla voice read numbers as nonsense. The fix was not a better model but a small, tested function that writes numbers out the way people say them."
